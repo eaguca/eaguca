@@ -16,14 +16,14 @@ EstudIA 2026 · SQL, Power BI · Proyecto en equipo
 
 Busqué y limpié datos públicos de MinDefensa: de 27.801 registros a 23.525 limpios y 11.759 en análisis. Formulé las consultas SQL para calidad, agregación y comparación de indicadores y construí el tablero en Power BI.
 
-[Ver repositorio](https://github.com/eaguca/Caracterizacion-de-los-homicidios-en-Colombia-durante-el-periodo-nov-2025-oct-2026)
+[Ver repositorio](https://github.com/eaguca/homicidios-colombia)
 
 ### Ficha automática de mercado y entorno para evaluar inmuebles en Medellín
 Hackatón EstudIA 2026 · SQL, Power BI · Caso Venture One SAS, proyecto en equipo
 
 Busqué, integré y limpié datos de mercado, entorno y normativa urbana de Medellín; formulé las consultas y transformaciones, consolidé las fichas por inmueble y construí el tablero en Power BI.
 
-[Ver repositorio](https://github.com/eaguca/Ficha-automatica-de-mercado-y-entorno-para-evaluar-inmuebles-en-Medellin)
+[Ver repositorio](https://github.com/eaguca/ficha-inmuebles-medellin)
 
 ## Herramientas
 
