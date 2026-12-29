@@ -14,7 +14,7 @@ Estimamos que, sin pandemia, el sistema habría movido unos 256 millones de pasa
 ### Caracterización de los homicidios en Colombia (noviembre 2025 - octubre 2026)
 EstudIA 2026 · SQL, Power BI · Proyecto en equipo
 
-Busqué y limpié datos públicos de MinDefensa: de 27.801 registros a 23.525 limpios y 11.759 en análisis. Formulé las consultas SQL para calidad, agregación y comparación de indicadores y construí el tablero en Power BI.
+Revisé la calidad de 27.801 registros públicos de MinDefensa y construí una vista de análisis de 13.879 hechos y 13.994 víctimas (nov 2025 - oct 2026). Formulé las consultas SQL para calidad, agregación y comparación de indicadores y construí el tablero en Power BI.
 
 [Ver repositorio](https://github.com/eaguca/homicidios-colombia)
 
