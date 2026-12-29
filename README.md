@@ -1,6 +1,6 @@
 # Esteban Agudelo
 
-Economista de la Universidad de Antioquia y analista de datos junior en Medellín, Colombia. Tengo más de tres años de experiencia en supervisión de obra y coordinación de equipos y busco mi primera oportunidad como analista de datos. Trabajo con SQL, Python (pandas), Excel y Power BI para limpiar, explorar y visualizar datos.
+Economista de la Universidad de Antioquia y analista de datos junior en Medellín, Colombia. Tengo más de tres años de experiencia en supervisión de obra y coordinación de equipos. Busco mi primera oportunidad como analista de datos. Trabajo con SQL, Python (pandas), Excel y Power BI para limpiar, explorar y visualizar datos.
 
 ## Proyectos
 
