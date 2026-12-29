@@ -19,7 +19,7 @@ Revisé la calidad de 27.801 registros públicos de MinDefensa y construí una v
 [Ver repositorio](https://github.com/eaguca/homicidios-colombia)
 
 ### Ficha automática de mercado y entorno para evaluar inmuebles en Medellín
-Hackatón EstudIA 2026 · SQL, Power BI · Caso Venture One SAS, proyecto en equipo
+Hackatón EstudIA 2026 · Python, Power BI · Caso Venture One SAS, proyecto en equipo
 
 Busqué, integré y limpié datos de mercado, entorno y normativa urbana de Medellín; formulé las consultas y transformaciones, consolidé las fichas por inmueble y construí el tablero en Power BI.
 
