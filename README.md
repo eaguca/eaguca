@@ -30,4 +30,4 @@ SQL · Python (pandas) · Power BI · Excel · Git · Linux
 
 ## Contacto
 
-Escríbeme a [esteban.agudeloc@protonmail.com](mailto:esteban.agudeloc@protonmail.com) o revisa mi [CV en PDF](https://drive.proton.me/urls/FFE1Z78WKM#3UxcDsZJlmDK).
+Escríbeme a [esteban.agudeloc@protonmail.com](mailto:esteban.agudeloc@protonmail.com) o revisa mi [CV en PDF](https://drive.proton.me/urls/5PWD8GPW74#1pyTjozf8xxo).
