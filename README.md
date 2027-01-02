@@ -1,10 +1,10 @@
 # Esteban Agudelo
 
-Economista y analista de datos junior en Medellín. Trabajé más de tres años coordinando proyectos y equipos de obra; en 2026 completé formación en análisis de datos y lideré dos proyectos con SQL, Python y Power BI. Busco mi primera oportunidad como analista de datos junior.
+Economista en Medellín. Trabajé más de tres años coordinando proyectos y equipos de obra; en 2026 completé formación en análisis de datos y lideré dos proyectos con SQL, Python y Power BI. Busco mi primera oportunidad como analista de datos junior.
 
 ## Proyectos
 
-### Metrix: caída de pasajeros del Metro de Medellín
+### Metrix: caída de pasajeros del Metro de Medellín durante la pandemia
 
 Coordiné y lideré un equipo de 5 personas en Data Tank (EstudIA · Universidad EAFIT, diciembre de 2026). El equipo estimó que se perdieron cerca de 126 millones de pasajeros entre enero y noviembre de 2020, el 49 % de lo esperado. El modelo de regresión lineal en Python tuvo 3,4 % de error medio mensual al predecir 2019; uno más simple, 12,5 %.
 
@@ -22,12 +22,10 @@ Participé en el equipo de 5 personas que resolvió el Reto 13 de Venture One SA
 
 [Fichas, tablero y validación](https://github.com/eaguca/ficha-inmuebles-medellin)
 
-Los tres proyectos fueron en equipo; mantengo los repositorios.
-
 ## Herramientas
 
 SQL · Python (pandas) · Power BI · Excel · Git · Linux
 
 ## Contacto
 
-Escríbeme a [esteban.agudeloc@protonmail.com](mailto:esteban.agudeloc@protonmail.com) o revisa mi [CV en PDF](https://drive.proton.me/urls/5PWD8GPW74#1pyTjozf8xxo).
+¿Tienes una vacante o una pregunta? Escríbeme a [esteban.agudeloc@protonmail.com](mailto:esteban.agudeloc@protonmail.com) o revisa mi [CV en PDF](https://drive.proton.me/urls/5PWD8GPW74#1pyTjozf8xxo).
